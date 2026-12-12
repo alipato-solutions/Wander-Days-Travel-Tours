@@ -1,0 +1,66 @@
+[
+  {
+    "id": "kuala-lumpur",
+    "order": 1,
+    "place": "Kuala Lumpur",
+    "package": "singapore-kl",
+    "src": "gallery/kuala-lumpur.jpg",
+    "alt": "The illuminated Petronas Twin Towers rising above KLCC Park at dusk in Kuala Lumpur, Malaysia"
+  },
+  {
+    "id": "taipei-skyline",
+    "order": 2,
+    "place": "Taipei",
+    "package": "taiwan",
+    "src": "gallery/taipei-skyline.jpg",
+    "alt": "Panoramic twilight view of Taipei 101 and city lights glowing beneath mountain ridges in Taiwan"
+  },
+  {
+    "id": "sun-moon-lake",
+    "order": 3,
+    "place": "Sun Moon Lake",
+    "package": "taiwan",
+    "src": "gallery/sun-moon-lake.jpg",
+    "alt": "The ornate multi-tiered Ci En Pagoda standing among tall pines at Sun Moon Lake, Taiwan"
+  },
+  {
+    "id": "el-nido-beach",
+    "order": 4,
+    "place": "El Nido",
+    "package": "palawan-el-nido",
+    "src": "gallery/el-nido-beach.jpg",
+    "alt": "White sand, crystal shallows, and sculpted limestone rocks at Corong Corong Beach in El Nido, Palawan"
+  },
+  {
+    "id": "boracay-beach",
+    "order": 5,
+    "place": "Boracay",
+    "package": "boracay",
+    "src": "gallery/boracay-beach.jpg",
+    "alt": "Coconut palms and white powdery sand along the turquoise shoreline of Boracay's White Beach"
+  },
+  {
+    "id": "siargao-boardwalk",
+    "order": 6,
+    "place": "Siargao",
+    "package": "siargao",
+    "src": "gallery/siargao-boardwalk.jpg",
+    "alt": "The iconic Cloud 9 wooden boardwalk and surf tower silhouetted against pastel dusk clouds in Siargao"
+  },
+  {
+    "id": "hong-kong-harbour",
+    "order": 7,
+    "place": "Hong Kong",
+    "package": "hong-kong-disneyland",
+    "src": "gallery/hong-kong-harbour.jpg",
+    "alt": "Golden sunlight shimmering across Victoria Harbour in front of Hong Kong's dramatic waterfront skyline"
+  },
+  {
+    "id": "batanes-lighthouse",
+    "order": 8,
+    "place": "Batanes",
+    "package": "batanes",
+    "src": "gallery/batanes-lighthouse.jpg",
+    "alt": "Basco Lighthouse standing proudly over verdant hills and blue skies in Batanes, Philippines"
+  }
+]

@@ -1,0 +1,298 @@
+[
+  {
+    "id": "taiwan-taichung-taipei",
+    "order": 1,
+    "name": "Taichung–Taipei Tour",
+    "packageId": "taiwan",
+    "duration": "4D3N",
+    "currency": "PHP",
+    "price": 28999,
+    "departs": "Out Manila via Cebu Pacific",
+    "countries": ["Taiwan"],
+    "note": "Secure your slot now for only ₱15,000. 3D2N (AirAsia / PAL) and 5D3N Taiwan departures are also available.",
+    "photo": {
+      "src": "tours/taiwan-taichung-taipei.jpg",
+      "alt": "Scenic lakeside ropeway terminal and forested mountain ridge at Sun Moon Lake in central Taiwan"
+    },
+    "days": [
+      {
+        "day": "1",
+        "route": ["Taoyuan", "Taichung"],
+        "meals": "Lunch",
+        "highlights": [
+          "Arrive at Taoyuan airport and meet your tour guide",
+          "Transfer to Taichung and visit Chungshe Flower Garden",
+          "Sun Moon Lake with cruise ship included",
+          "Tea Garden visit and free time at Night Market",
+          "Check-in at 4-star Mei Hotel or similar"
+        ]
+      },
+      {
+        "day": "2",
+        "route": ["Taichung", "Taipei"],
+        "meals": "Breakfast · BBQ Buffet Lunch",
+        "highlights": [
+          "Transfer to Taipei and visit a local Cake Shop",
+          "LOHAS Park cherry blossoms (or Chiang Kai-Shek Shilin Residence Garden)",
+          "BBQ Buffet Lunch",
+          "Liberty Square honor guard performance and Taipei 101 outside view",
+          "Free time for shopping in Ximending; 4-star Century Hotel Taoyuan or similar"
+        ]
+      },
+      {
+        "day": "3",
+        "route": ["Taipei"],
+        "meals": "Breakfast · Lunch",
+        "highlights": [
+          "Jade Handicraft stop and Yehliu Geopark",
+          "Shifen Waterfall and Shifen Old Street",
+          "Chinese sky lantern release (1 lantern per 4 pax included)",
+          "Duty Free Shop or Cosmetic Shop"
+        ]
+      },
+      {
+        "day": "4",
+        "route": ["Taipei", "Taoyuan"],
+        "meals": "Breakfast",
+        "highlights": [
+          "Hotel breakfast",
+          "Transfer to Taoyuan airport and fly back home"
+        ]
+      }
+    ],
+    "included": [
+      "Roundtrip airfare via Cebu Pacific (10kg hand-carry)",
+      "3 nights twin-sharing hotel (4-star or similar) with daily breakfast",
+      "3 lunches as listed, including 1 BBQ Buffet",
+      "Private coach with English-speaking tour guide",
+      "Sightseeing tours with first-way entrance fees",
+      "Basic travel insurance"
+    ],
+    "excluded": [
+      "Check-in baggage allowance (optional add-on)",
+      "Dinners and personal expenses",
+      "Airline/PH travel taxes and tipping (confirm upon quote)"
+    ]
+  },
+  {
+    "id": "ultimate-bali-holiday",
+    "order": 2,
+    "name": "Ultimate Bali Holiday",
+    "packageId": "bali",
+    "duration": "5D4N",
+    "currency": "PHP",
+    "price": 36999,
+    "departs": "Out Manila via Cebu Pacific",
+    "countries": ["Indonesia"],
+    "note": "Secure your slot now for only ₱10,000. 4D3N (₱28,999) and 5D3N (₱35,999) Bali packages are also available.",
+    "photo": {
+      "src": "tours/ultimate-bali.jpg",
+      "alt": "Lush palm trees and stepped green rice terraces in Tegallalang, Ubud, Bali, Indonesia"
+    },
+    "days": [
+      {
+        "day": "1",
+        "route": ["Manila", "Bali"],
+        "meals": "Lunch · Dinner",
+        "highlights": [
+          "Flight MNL–DPS via Cebu Pacific and arrival meet & greet",
+          "Visit Uluwatu Temple and Coffee Factory",
+          "Lunch stop, hotel check-in, and dinner at a local restaurant"
+        ]
+      },
+      {
+        "day": "2",
+        "route": ["Bedugul", "Tanah Lot"],
+        "meals": "Breakfast · Lunch · Dinner",
+        "highlights": [
+          "Mengwi Royal Temple (Taman Ayun Temple)",
+          "Wanagiri Hidden Hill (Bali Swing & Nest)",
+          "Lake Beratan and Ulun Danu Temple",
+          "Tanah Lot Temple"
+        ]
+      },
+      {
+        "day": "3",
+        "route": ["Kintamani", "Ubud"],
+        "meals": "Breakfast · Lunch · Dinner",
+        "highlights": [
+          "Tohpati Batik Village and Tirta Empul Spring Temple",
+          "Kintamani Volcano View",
+          "Tegalalang Rice Terraces"
+        ],
+        "optional": "Jungle Swing at Tegalalang"
+      },
+      {
+        "day": "4",
+        "route": ["Lempuyang", "East Bali"],
+        "meals": "Breakfast · Lunch · Dinner",
+        "highlights": [
+          "Lempuyang Temple (Gate of Heaven)",
+          "Tirta Gangga Water Palace",
+          "Virgin Beach"
+        ]
+      },
+      {
+        "day": "5",
+        "route": ["Bali", "Manila"],
+        "meals": "Breakfast",
+        "highlights": [
+          "Breakfast at the hotel and check-out",
+          "Transfer to airport for departure flight DPS–MNL"
+        ]
+      }
+    ],
+    "included": [
+      "Roundtrip airfare via Cebu Pacific with 7kg hand-carry luggage",
+      "5D4N 4-star hotel accommodation or similar",
+      "Full-board meals (4 breakfasts, 4 lunches, 4 dinners)",
+      "All entrance and admission fees per itinerary",
+      "1 bottle of water per day",
+      "English-speaking tour guide"
+    ],
+    "excluded": [
+      "Check-in baggage allowance (optional add-on)",
+      "Optional Jungle Swing and personal expenses",
+      "PH travel tax, tipping, and travel insurance (confirm upon quote)"
+    ]
+  },
+  {
+    "id": "thailand-pattaya-bangkok",
+    "order": 3,
+    "name": "Pattaya & Bangkok Holiday",
+    "duration": "4D3N",
+    "currency": "PHP",
+    "price": 35999,
+    "departs": "Out Manila via Cebu Pacific",
+    "countries": ["Thailand"],
+    "note": "Secure your slot now for only ₱10,000. 4D3N Bangkok–Pattaya (₱27,999) and 5D3N Golden Thailand are also available.",
+    "photo": {
+      "src": "tours/thailand-pattaya-bangkok.jpg",
+      "alt": "The intricately hand-carved wooden spires of the Sanctuary of Truth framed by tropical trees in Pattaya, Thailand"
+    },
+    "days": [
+      {
+        "day": "1",
+        "route": ["Manila", "Bangkok", "Pattaya"],
+        "meals": "Lunch",
+        "highlights": [
+          "Arrive at Bangkok airport and enjoy buffet lunch at a local Thai restaurant",
+          "Half-day Bangkok city tour: Wat Arun (with Chao Phraya boat transfer)",
+          "Metal Castle and Gems Shop",
+          "Check-in at 3-star Tarawish Hotel or similar"
+        ]
+      },
+      {
+        "day": "2",
+        "route": ["Pattaya", "Bangkok"],
+        "meals": "Breakfast · Lunch · Dinner",
+        "highlights": [
+          "Sanctuary of Truth and Khao Chi Chan (Laser Buddha)",
+          "Buffet lunch at Nong Nooch Village & Botanical Garden",
+          "Buffet dinner at Pattaya Tower, then evening transfer back to Bangkok"
+        ]
+      },
+      {
+        "day": "3",
+        "route": ["Bangkok"],
+        "meals": "Breakfast · Lunch",
+        "highlights": [
+          "Maeklong Railway Market",
+          "Damnoen Saduak Floating Market with boat ride",
+          "Lunch at a local Thai restaurant and return to hotel"
+        ]
+      },
+      {
+        "day": "4",
+        "route": ["Bangkok", "Manila"],
+        "meals": "Breakfast",
+        "highlights": [
+          "Hotel breakfast and check-out",
+          "Free time for leisure and shopping in Bangkok",
+          "Transfer to airport for departure back to Manila"
+        ]
+      }
+    ],
+    "included": [
+      "Roundtrip airfare via Cebu Pacific with 7kg hand-carry baggage",
+      "4D3N hotel accommodation (3-star Tarawish Hotel or similar)",
+      "Meals as per itinerary (including buffet lunches and Pattaya Tower buffet dinner)",
+      "Private coach for airport & tour transfers",
+      "Bangkok City Tour, Nong Nooch Village, Sanctuary of Truth & Floating Market",
+      "All entrances, admissions, and English-speaking tour guide"
+    ],
+    "excluded": [
+      "Check-in baggage allowance (optional add-on)",
+      "Other meals and personal expenses",
+      "PH travel tax and tipping (confirm upon quote)"
+    ]
+  },
+  {
+    "id": "bangkok-free-city-tour",
+    "order": 4,
+    "name": "Bangkok w/ Free City Tour",
+    "packageId": "bangkok",
+    "duration": "4D3N",
+    "currency": "PHP",
+    "price": 25888,
+    "departs": "Out Manila via Cebu Pacific",
+    "countries": ["Thailand"],
+    "note": "Secure your slot now for only ₱12,999. Includes local travel insurance upon submitting guest names 3 days before arrival.",
+    "photo": {
+      "src": "tours/bangkok-city-tour.jpg",
+      "alt": "Wat Arun rising above the shimmering Chao Phraya River at sunset in Bangkok, Thailand"
+    },
+    "days": [
+      {
+        "day": "1",
+        "route": ["Manila", "Bangkok"],
+        "highlights": [
+          "Meet and greet at Bangkok airport",
+          "Transfer to hotel and check-in"
+        ]
+      },
+      {
+        "day": "2",
+        "route": ["Bangkok"],
+        "meals": "Breakfast",
+        "highlights": [
+          "Complimentary Half-Day Bangkok City Tour — choose 1 of 3 options:",
+          "Option 1: Wat Saket (Golden Mountain), Wat In (Standing Buddha), Lucky Temple & Gems",
+          "Option 2: Wat Arun (Temple of Dawn) with Chao Phraya River boat transfer",
+          "Option 3: Chao Phraya Canal Tour, Golden Sitting Buddha & fish feeding (min. 4 pax)"
+        ],
+        "optional": "Afternoon optional Bangkok tours"
+      },
+      {
+        "day": "3",
+        "route": ["Bangkok"],
+        "meals": "Breakfast",
+        "highlights": [
+          "Full free day at leisure for shopping, street food, and nearby attractions"
+        ],
+        "optional": "Optional day tours available on request"
+      },
+      {
+        "day": "4",
+        "route": ["Bangkok", "Manila"],
+        "meals": "Breakfast",
+        "highlights": [
+          "Hotel breakfast and free time at leisure",
+          "Transfer to airport for departure back to Manila"
+        ]
+      }
+    ],
+    "included": [
+      "Roundtrip airfare via Cebu Pacific with 7kg carry-on baggage",
+      "3 nights hotel accommodation with daily breakfast",
+      "Free roundtrip airport transfers",
+      "Free half-day Bangkok City Tour with English-speaking guide",
+      "Local travel insurance (with guest passport copy / name list 3 days prior)"
+    ],
+    "excluded": [
+      "Check-in baggage allowance (optional add-on)",
+      "Lunch, dinner, optional tours, and personal expenses",
+      "PH travel tax and tipping (confirm upon quote)"
+    ]
+  }
+]

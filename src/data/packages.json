@@ -1,0 +1,356 @@
+[
+  {
+    "id": "da-nang",
+    "order": 1,
+    "group": "international",
+    "name": "Da Nang, Vietnam",
+    "subtitle": "5D3N · Dec 2026 – Jun 2027",
+    "currency": "PHP",
+    "price": 24499,
+    "unit": "all-in",
+    "duration": "5D3N",
+    "departs": "Charter Flight",
+    "blurb": "Golden Bridge, Ba Na Hills, and coastal Vietnam with charter flight, hotel, meals, and guided tours.",
+    "included": "charter flight with baggage allowance, 3 nights accommodation, meals, sightseeing tours. Reserve your slot for ₱10,000.",
+    "photo": {
+      "src": "packages/da-nang.jpg",
+      "alt": "Aerial view of the Golden Bridge held up by giant stone hands in the mountains of Ba Na Hills, Da Nang, Vietnam",
+      "position": "55% 55%"
+    }
+  },
+  {
+    "id": "bangkok",
+    "order": 2,
+    "group": "international",
+    "name": "Bangkok, Thailand",
+    "subtitle": "4D3N All-In w/ Free City Tour",
+    "currency": "PHP",
+    "price": 25888,
+    "unit": "all-in",
+    "duration": "4D3N",
+    "departs": "Via Cebu Pacific",
+    "blurb": "Roundtrip Cebu Pacific flights, 3 nights hotel, airport transfers, and your choice of complimentary city tour.",
+    "included": "roundtrip Cebu Pacific airfare (7kg carry-on), 3 nights hotel with daily breakfast, airport transfers, free half-day Bangkok city tour, local travel insurance.",
+    "photo": {
+      "src": "packages/bangkok.jpg",
+      "alt": "Wat Arun temple spires silhouetted against a golden sunset over the Chao Phraya River in Bangkok, Thailand",
+      "position": "52% 55%"
+    }
+  },
+  {
+    "id": "taiwan",
+    "order": 3,
+    "group": "international",
+    "name": "Taichung–Taipei",
+    "subtitle": "4D3N Taiwan Tour",
+    "currency": "PHP",
+    "price": 28999,
+    "unit": "all-in",
+    "duration": "4D3N",
+    "departs": "Via Cebu Pacific",
+    "stops": [
+      "Taoyuan",
+      "Taichung",
+      "Taipei"
+    ],
+    "blurb": "Sun Moon Lake cruise, Chungshe Flower Garden, Taipei 101, Yehliu Geopark, and Shifen sky lanterns.",
+    "included": "roundtrip Cebu Pacific airfare (10kg hand-carry), 3 nights 4-star hotel with breakfast, 3 lunches (1 BBQ buffet), private coach, English guide, entrance fees, basic insurance.",
+    "photo": {
+      "src": "packages/taiwan.jpg",
+      "alt": "Taipei 101 skyscraper rising over green parklands under a clear blue sky in Taipei, Taiwan",
+      "position": "40% 35%"
+    }
+  },
+  {
+    "id": "bali",
+    "order": 4,
+    "group": "international",
+    "name": "Ultimate Bali",
+    "subtitle": "4D3N from ₱28,999 · 5D4N Full Board ₱36,999",
+    "currency": "PHP",
+    "price": 28999,
+    "unit": "all-in",
+    "duration": "4D3N / 5D4N",
+    "departs": "Via Cebu Pacific",
+    "stops": [
+      "Uluwatu",
+      "Bedugul",
+      "Kintamani",
+      "Lempuyang"
+    ],
+    "blurb": "Ulun Danu Temple, Tanah Lot, Kintamani Volcano, Ubud rice terraces, and Gate of Heaven — flights and tours sorted.",
+    "included": "roundtrip Cebu Pacific airfare (7kg hand-carry), 4-star hotel, meals per itinerary, guided sightseeing tours, entrance fees, English-speaking guide. Reserve for ₱10,000.",
+    "photo": {
+      "src": "packages/bali.jpg",
+      "alt": "Tiered meru shrines of Pura Ulun Danu Bratan floating on misty Lake Beratan in Bali, Indonesia",
+      "position": "38% 45%"
+    }
+  },
+  {
+    "id": "hanoi-sapa",
+    "order": 5,
+    "group": "international",
+    "name": "Hanoi & Sapa",
+    "subtitle": "5D3N Vietnam · 20kg Check-In Baggage",
+    "currency": "PHP",
+    "price": 35999,
+    "unit": "all-in",
+    "duration": "5D3N",
+    "departs": "Via Vietnam Airlines",
+    "stops": [
+      "Hanoi",
+      "Sapa",
+      "Fansipan"
+    ],
+    "blurb": "Vietnam Airlines flights with 20kg check-in baggage, Hanoi & Sapa hotels, and Fansipan two-way cable car.",
+    "included": "roundtrip Vietnam Airlines airfare with 20kg baggage & in-flight meals, 1N Sapa + 2N Hanoi 3-star hotel, 7 meals, Fansipan cable car, guide, airport transfers.",
+    "photo": {
+      "src": "packages/hanoi-sapa.jpg",
+      "alt": "Lush emerald green terraced rice fields carved into the mountain slopes near Sapa, northern Vietnam",
+      "position": "50% 50%"
+    }
+  },
+  {
+    "id": "halong-bay",
+    "order": 6,
+    "group": "international",
+    "name": "Sapa, Hanoi & Ha Long Bay",
+    "subtitle": "6D4N Northern Vietnam",
+    "currency": "PHP",
+    "price": 37499,
+    "unit": "all-in",
+    "duration": "6D4N",
+    "stops": [
+      "Sapa",
+      "Hanoi",
+      "Ha Long Bay"
+    ],
+    "blurb": "Northern Vietnam’s big three in one sweep — misty Sapa peaks, bustling Hanoi, and emerald Ha Long Bay.",
+    "included": "4 nights hotel accommodation, 8 meals, sightseeing tours as specified, English-speaking guide, air-conditioned tour bus, required entrance tickets. Reserve for ₱10,000.",
+    "photo": {
+      "src": "packages/halong-bay.jpg",
+      "alt": "A traditional boat cruising across emerald waters beneath towering limestone karsts in Ha Long Bay, Vietnam",
+      "position": "55% 60%"
+    }
+  },
+  {
+    "id": "singapore-kl",
+    "order": 7,
+    "group": "international",
+    "name": "Singapore & Kuala Lumpur",
+    "subtitle": "6D4N w/ Universal Studios Singapore",
+    "currency": "PHP",
+    "price": 39999,
+    "unit": "all-in",
+    "duration": "6D4N",
+    "departs": "Via Cebu Pacific",
+    "stops": [
+      "Singapore",
+      "Universal Studios",
+      "Kuala Lumpur"
+    ],
+    "blurb": "Two countries in one trip — Singapore city tour, Universal Studios ticket, and Kuala Lumpur sightseeing.",
+    "included": "roundtrip Cebu Pacific airfare (7kg hand-carry), 2N Singapore + 2N Kuala Lumpur hotel with daily breakfast, city tours, Universal Studios entrance ticket, private coach, guide, travel insurance.",
+    "photo": {
+      "src": "packages/singapore-kl.jpg",
+      "alt": "Lotus-shaped ArtScience Museum and the gleaming skyline along Singapore's Marina Bay waterfront at dusk",
+      "position": "52% 45%"
+    }
+  },
+  {
+    "id": "hong-kong-disneyland",
+    "order": 8,
+    "group": "international",
+    "name": "Hong Kong + Disneyland",
+    "subtitle": "3D2N Buy 1 Get 1 Promo (2 Pax)",
+    "currency": "PHP",
+    "price": 42499,
+    "unit": "for 2 pax",
+    "duration": "3D2N",
+    "departs": "Via Greater Bay Airlines",
+    "blurb": "Book 2 pax for ₱42,499 total! Greater Bay Airlines flights with 20kg baggage, hotel, city tour, and Disneyland.",
+    "included": "roundtrip Greater Bay Airlines airfare (20kg check-in), 2 nights Rambler Oasis or similar, outside breakfast, half-day HK city tour, FREE Disneyland ticket & transfers.",
+    "photo": {
+      "src": "packages/hong-kong.jpg",
+      "alt": "The fairytale spires of the Hong Kong Disneyland castle framed by blue skies and cheerful park visitors",
+      "position": "50% 42%"
+    }
+  },
+  {
+    "id": "jeju-korea",
+    "order": 9,
+    "group": "international",
+    "name": "Jeju, South Korea",
+    "subtitle": "4D3N & 5D4N Land Arrangement",
+    "currency": "PHP",
+    "price": 50599,
+    "unit": "per pax",
+    "duration": "4D3N",
+    "blurb": "Scenic Jeju Island land packages with group discount rates from 1 to 8+ pax — flights & insurance can be arranged.",
+    "included": "hotel accommodation, roundtrip airport transfers, meals & tours per itinerary, admission fees, English-speaking guide, 1 bottle of water per day.",
+    "photo": {
+      "src": "packages/jeju.jpg",
+      "alt": "Blooming blue hydrangeas in front of Seongsan Ilchulbong volcanic peak at blue hour on Jeju Island, South Korea",
+      "position": "50% 55%"
+    }
+  },
+  {
+    "id": "palawan-el-nido",
+    "order": 10,
+    "group": "local",
+    "name": "Puerto Princesa & El Nido",
+    "subtitle": "4D3N All-In w/ Cebu Pacific Airfare",
+    "currency": "PHP",
+    "price": 14999,
+    "unit": "all-in",
+    "duration": "4D3N",
+    "departs": "Via Cebu Pacific",
+    "stops": [
+      "Puerto Princesa",
+      "El Nido"
+    ],
+    "blurb": "Cebu Pacific flights, 4D3N hotel with breakfast, PPS City Tour, and El Nido Island Hopping Tour A with lunch.",
+    "included": "roundtrip Cebu Pacific airfare, 4D3N hotel with daily breakfast, airport transfers, El Nido Island Hopping Tour A with lunch, PPS City Tour, hotel taxes & LGU fees. Reserve for ₱10,000.",
+    "photo": {
+      "src": "packages/palawan.jpg",
+      "alt": "Coral and rose twilight sky glowing behind limestone island silhouettes across calm waters in El Nido, Palawan",
+      "position": "62% 60%"
+    }
+  },
+  {
+    "id": "cebu",
+    "order": 11,
+    "group": "local",
+    "name": "Cebu",
+    "subtitle": "4D3N All-In w/ Cebu Pacific Airfare",
+    "currency": "PHP",
+    "price": 14999,
+    "unit": "all-in",
+    "duration": "4D3N",
+    "departs": "Via Cebu Pacific",
+    "blurb": "Four days in Cebu with roundtrip Cebu Pacific flights, hotel breakfast, airport transfers, and Cebu City Tour.",
+    "included": "roundtrip Cebu Pacific airfare, 4D3N hotel accommodation, daily hotel breakfast, roundtrip airport transfers, hotel taxes & surcharges, Cebu City Tour.",
+    "photo": {
+      "src": "packages/cebu.jpg",
+      "alt": "Ornate green-tiled roofs and sculpted dragons atop the Cebu Taoist Temple in Cebu City, Philippines",
+      "position": "55% 40%"
+    }
+  },
+  {
+    "id": "boracay",
+    "order": 12,
+    "group": "local",
+    "name": "Boracay",
+    "subtitle": "3D2N + Free Island Hopping Tour",
+    "currency": "PHP",
+    "price": 2999,
+    "unit": "per pax",
+    "duration": "3D2N",
+    "blurb": "White Beach getaway with Caticlan or Kalibo land & sea transfers, kawa hot bath, and free island hopping.",
+    "included": "3D2N hotel with breakfast (select hotels), roundtrip land & sea airport transfers, free island hopping (no lunch), kawa hot bath, free mermaid photoshoot (subject to availability).",
+    "photo": {
+      "src": "packages/boracay.jpg",
+      "alt": "Tall coconut palms framing powdery white sand and turquoise ocean waters on Boracay's White Beach",
+      "position": "45% 55%"
+    }
+  },
+  {
+    "id": "siargao",
+    "order": 13,
+    "group": "local",
+    "name": "Siargao",
+    "subtitle": "3D2N Land Arrangement",
+    "currency": "PHP",
+    "price": 2999,
+    "unit": "per pax",
+    "duration": "3D2N",
+    "blurb": "Island palms and surf breaks with tiered group rates (1 to 5+ pax) — add Land, Sohoton, or Tri-Island tours.",
+    "included": "3D2N hotel accommodation, daily hotel breakfast (select hotels), roundtrip airport transfer. Optional Land, Sohoton, Tri-Island & Corregidor tours available.",
+    "photo": {
+      "src": "packages/siargao.jpg",
+      "alt": "The wooden Cloud 9 surf boardwalk stretching out toward the ocean pavilion under a fiery golden sunset in Siargao",
+      "position": "65% 50%"
+    }
+  },
+  {
+    "id": "bohol",
+    "order": 14,
+    "group": "local",
+    "name": "Bohol",
+    "subtitle": "3D2N Land Arrangement",
+    "currency": "PHP",
+    "price": 2899,
+    "unit": "per pax",
+    "duration": "3D2N",
+    "blurb": "Chocolate Hills and Panglao stays with group discount tiers — add Countryside, Panglao, or Island Hopping tours.",
+    "included": "3D2N hotel accommodation, daily hotel breakfast, roundtrip airport transfers. Optional Countryside, Island Hopping, Panglao, and Anda tours available.",
+    "photo": {
+      "src": "packages/bohol.jpg",
+      "alt": "Conical grass-covered domes of the Chocolate Hills stretching across the tropical plains of Bohol, Philippines",
+      "position": "45% 55%"
+    }
+  },
+  {
+    "id": "coron",
+    "order": 15,
+    "group": "local",
+    "name": "Coron, Palawan",
+    "subtitle": "3D2N Land Arrangement",
+    "currency": "PHP",
+    "price": 2899,
+    "unit": "per pax",
+    "duration": "3D2N",
+    "blurb": "Emerald lagoons and limestone cliffs with barkada group rates — add Coron Town, Super Ultimate, or Reef tours.",
+    "included": "3D2N hotel accommodation, daily hotel breakfast, roundtrip airport transfers, hotel taxes & surcharges. Optional island, town, cave & safari tours available.",
+    "photo": {
+      "src": "packages/coron.jpg",
+      "alt": "A lone kayaker paddling through emerald waters beneath sheer limestone walls at Twin Lagoon in Coron, Palawan",
+      "position": "38% 60%"
+    }
+  },
+  {
+    "id": "batanes",
+    "order": 16,
+    "group": "local",
+    "name": "Batanes",
+    "subtitle": "3D2N & 4D3N Island Tours",
+    "currency": "PHP",
+    "price": 4899,
+    "unit": "per pax",
+    "duration": "3D2N / 4D3N",
+    "stops": [
+      "North Batan",
+      "South Batan",
+      "Sabtang Island"
+    ],
+    "blurb": "Breathtaking hills, stone houses, and lighthouses — choose North Batan, South Batan, Sabtang, or all three.",
+    "included": "hotel accommodation with daily breakfast, airport transfers, selected land & boat tours, PAMB/port/environmental fees, tour guide. Airfare can be arranged.",
+    "photo": {
+      "src": "packages/batanes.jpg",
+      "alt": "The white-and-red Basco Lighthouse standing atop rolling green coastal hills in Batanes, Philippines",
+      "position": "48% 45%"
+    }
+  },
+  {
+    "id": "dumaguete-siquijor",
+    "order": 17,
+    "group": "local",
+    "name": "Dumaguete & Siquijor",
+    "subtitle": "4D3N Twin-Island Tour",
+    "currency": "PHP",
+    "price": 7499,
+    "unit": "per pax",
+    "duration": "4D3N",
+    "stops": [
+      "Dumaguete",
+      "Siquijor"
+    ],
+    "blurb": "Cambugahay Falls, coastal spots, and twin-island hopping with ferry transfers, city tour, and Siquijor tour.",
+    "included": "4D3N hotel with breakfast (select hotels), airport & port transfers, roundtrip ferry, Dumaguete half-day city tour, Siquijor coastal tour, entrance fees, driver-guide.",
+    "photo": {
+      "src": "packages/dumaguete-siquijor.jpg",
+      "alt": "Multi-tiered turquoise cascades pouring into a lush jungle swimming basin at Cambugahay Falls in Siquijor",
+      "position": "42% 50%"
+    }
+  }
+]

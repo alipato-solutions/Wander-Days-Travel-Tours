@@ -1,0 +1,65 @@
+[
+  {
+    "id": "international-tours",
+    "order": 1,
+    "name": "All-in Asia tour packages",
+    "line": "Roundtrip flights, 3-star & 4-star hotels, transfers, and guided tours across Taiwan, Bali, Thailand, Vietnam, Singapore, Malaysia, and Hong Kong."
+  },
+  {
+    "id": "local-packages",
+    "order": 2,
+    "name": "Philippine island getaways",
+    "line": "Airfare-inclusive Palawan and Cebu trips plus land arrangements for Boracay, Siargao, Bohol, Coron, Batanes, Dumaguete, and Siquijor."
+  },
+  {
+    "id": "private-group-tours",
+    "order": 3,
+    "name": "Private & barkada group tours",
+    "line": "Tiered group discount rates for barkadas, families, and company teams — the bigger your group, the lower your rate per pax."
+  },
+  {
+    "id": "land-arrangements",
+    "order": 4,
+    "name": "Flexible land arrangements",
+    "line": "Already booked your flights? Get hotel, airport transfers, and tours only — or ask us to arrange your roundtrip airfare too."
+  },
+  {
+    "id": "airfare-hotels",
+    "order": 5,
+    "name": "Airfare & hotel booking",
+    "line": "Domestic and international roundtrip tickets paired with vetted hotels and daily breakfast."
+  },
+  {
+    "id": "theme-parks-activities",
+    "order": 6,
+    "name": "Theme parks & island tours",
+    "line": "Hong Kong Disneyland, Universal Studios Singapore, El Nido & Coron island hopping, and Sohoton tours arranged upfront."
+  },
+  {
+    "id": "transfers-insurance",
+    "order": 7,
+    "name": "Transfers & travel insurance",
+    "line": "Airport pickups, land & sea transfers, private coaches, and travel insurance bundled smoothly into your itinerary."
+  },
+  {
+    "id": "luzon-road-trips",
+    "order": 8,
+    "name": "Luzon road trips & van tours",
+    "line": "Quick barkada getaways out of Manila with roundtrip air-conditioned van transfers, fuel, tolls, parking, room-sharing hotel, and a dedicated tour coordinator.",
+    "feature": {
+      "places": [
+        "La Union",
+        "Baguio",
+        "Baler",
+        "Ilocos"
+      ],
+      "points": [
+        "2D1N from ₱2,899/pax",
+        "3D2N Ilocos from ₱4,199",
+        "Air-con van, fuel & tolls",
+        "Hotel & tour coordinator"
+      ],
+      "ctaLabel": "Inquire about Luzon tours"
+    }
+  }
+]

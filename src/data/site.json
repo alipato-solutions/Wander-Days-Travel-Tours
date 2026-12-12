@@ -1,0 +1,148 @@
+{
+  "name": "Wander Days Travel and Tours",
+  "shortName": "Wander Days",
+  "tagline": "Amazing Adventures, Affordable Prices!",
+  "hashtag": "#WanderWithUs",
+  "seo": {
+    "title": "Wander Days Travel and Tours | Local & International Travel Deals",
+    "description": "Affordable local & international tour packages, private group tours, and all-in Asia deals from Wander Days Travel and Tours. Amazing Adventures, Affordable Prices!",
+    "ogImageAlt": "Wander Days Travel and Tours banner featuring Palawan El Nido tours and the tagline Amazing Adventures, Affordable Prices!"
+  },
+  "badge": {
+    "title": "Wander Days",
+    "role": "Travel & Tours Agency",
+    "sub": "Private Group Tours · Local & International Destinations"
+  },
+  "serviceArea": {
+    "headline": "Book online, nationwide",
+    "line": "Local Philippine getaways & international Asia tours",
+    "note": "Send your destination, preferred travel date, guest names, adults/children count, and contact number.",
+    "country": "PH"
+  },
+  "contact": {
+    "mobile": "+63 976 406 9755",
+    "mobileE164": "+639764069755",
+    "email": "wanderdaystravelandtours@gmail.com",
+    "facebookUrl": "https://www.facebook.com/WanderDaysTravelandTours",
+    "facebookName": "Wander Days Travel and Tours"
+  },
+  "hero": {
+    "packageId": "palawan-el-nido",
+    "photo": {
+      "src": "hero/el-nido-lagoon.jpg",
+      "alt": "Crystal-clear turquoise water and a blue outrigger banca moored beside towering limestone cliffs in Big Lagoon, El Nido, Palawan",
+      "caption": "Big Lagoon, El Nido, Palawan"
+    },
+    "headlineBefore": "Amazing adventures,",
+    "headlineHighlight": "affordable",
+    "headlineAfter": "prices.",
+    "sub": "Local & international tours — travel more, worry less. #WanderWithUs"
+  },
+  "marquee": [
+    "boracay",
+    "palawan-el-nido",
+    "da-nang",
+    "taiwan",
+    "bali"
+  ],
+  "packagesSection": {
+    "titleTop": "Featured",
+    "titleBottom": "packages",
+    "intro": "Per person, straight from our latest Facebook promos. Choose all-in Asia tours with roundtrip airfare or flexible Philippine & international land arrangements with group discount tiers.",
+    "asiaTitle": "International Asia deals",
+    "asiaUnit": "₱",
+    "asiaNote": "Lock in featured airfare packages with a low slot deposit starting at ₱10,000. Message us your dates and headcount to check available seats.",
+    "longhaulTitle": "Local Philippine escapes",
+    "longhaulUnit": "₱",
+    "longhaulNote": "Airfare-inclusive Palawan and Cebu deals plus budget-friendly island land arrangements with bigger discounts for barkadas and families.",
+    "footCta": "Inquire about a package",
+    "footNote": "Private group tour or custom dates? We arrange those too.",
+    "confirmNote": "Rates shown are “for as low as” promo prices from our current flyers and may vary by travel date and group size. Final rates are confirmed before booking.",
+    "asiaNoteTitle": "Reserve your slot, travel worry-free",
+    "asiaIncludes": [
+      "Roundtrip airfare (all-in tours)",
+      "3-star & 4-star hotels",
+      "Daily hotel breakfast",
+      "Airport & tour transfers",
+      "Guided sightseeing tours",
+      "Low slot deposit from ₱10,000"
+    ],
+    "panelCoversLabel": "Covers"
+  },
+  "toursSection": {
+    "titleTop": "Day by day",
+    "titleBottom": "guided tours",
+    "intro": "A closer look at our featured all-in Asia itineraries — exact stops, meals covered, hotels, and slot deposits straight from our flyers.",
+    "daysLabel": "Itinerary",
+    "includedLabel": "Included",
+    "excludedLabel": "Not included",
+    "cta": "Inquire for this itinerary"
+  },
+  "servicesSection": {
+    "titleTop": "What we",
+    "titleBottom": "arrange for you",
+    "intro": "Your journey, our passion — from private group tours and island hops to all-in international holidays."
+  },
+  "howToBook": {
+    "titleTop": "How to",
+    "titleBottom": "book with us",
+    "steps": [
+      {
+        "title": "Inquire",
+        "text": "Message Wander Days Travel and Tours on Facebook or call 0976 406 9755 with your destination and travel dates."
+      },
+      {
+        "title": "Choose",
+        "text": "Pick from all-in airfare packages, flexible land arrangements, or barkada group discount tiers that fit your budget."
+      },
+      {
+        "title": "Reserve",
+        "text": "Secure your slot with a low deposit (starting at ₱10,000 on featured airfare packages) to lock in your travel dates."
+      },
+      {
+        "title": "Wander",
+        "text": "Receive your confirmed itinerary, pack your bags, and enjoy a worry-free adventure. #WanderWithUs!"
+      }
+    ],
+    "cards": [
+      "Destination",
+      "Preferred Travel Date",
+      "Guest Names",
+      "No. of Adults",
+      "Children & Ages",
+      "Contact Number"
+    ],
+    "cardsLabel": "Send us these details",
+    "installmentNote": "Include these six details when you message us on Facebook or email wanderdaystravelandtours@gmail.com for a fast quote."
+  },
+  "about": {
+    "titleTop": "Your journey,",
+    "titleBottom": "our passion",
+    "paragraphs": [
+      "Wander Days Travel and Tours makes local and international getaways easy and budget-friendly — living by our promise of Amazing Adventures, Affordable Prices!",
+      "Whether you are eyeing an all-in trip to Taiwan, Bali, Bangkok, Vietnam, Singapore, Kuala Lumpur, or Hong Kong Disneyland, or planning a quick Philippine escape to Palawan, Boracay, Cebu, Siargao, Bohol, Coron, Batanes, or Siquijor, we handle the flights, hotels, transfers, and tours for you.",
+      "Solo travelers, couples, families, and private barkada groups are all welcome — with tiered group discount rates and low slot deposits so you can travel more and worry less."
+    ]
+  },
+  "gallerySection": {
+    "titleTop": "Where to",
+    "titleBottom": "wander next?",
+    "intro": "Highlights from our latest local and international tour promos. Tap any destination tag to jump straight to its package."
+  },
+  "testimonialsSection": {
+    "titleTop": "Stories from",
+    "titleBottom": "our travelers",
+    "intro": "Real moments from travelers who wandered with us."
+  },
+  "contactSection": {
+    "titleTop": "Book your",
+    "titleBottom": "adventure now",
+    "intro": "Message us on Facebook, call 0976 406 9755, or send an email — we’ll help you plan your next trip."
+  },
+  "footer": {
+    "titleTop": "Ready to",
+    "titleBottom": "wander?",
+    "lead": "Send us your destination, travel dates, and headcount — #WanderWithUs for current slots, group discount rates, and full inclusions.",
+    "installments": "Private Group Tours · Local & International Travel Deals"
+  }
+}
